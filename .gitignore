@@ -1,0 +1,52 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+*.egg-info/
+dist/
+build/
+*.egg
+
+# Virtual Environments
+venv/
+.venv/
+myenv/
+ENV/
+env/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+
+# Jupyter Notebook
+.ipynb_checkpoints/
+*.ipynb_checkpoints
+
+# Logs
+*.log
+
+# CSV data files (optional - comment out if you want to track data)
+*.csv
+
+# Environment variables
+.env
+.env.local
+
+# Trading Dashboard
+trading-dashboard/node_modules/
+trading-dashboard/.next/
+trading-dashboard/out/
+trading-dashboard/build/
+
+# MT5 specific
+*.xlsx
+mt5_account_creation.log
+
+# Workspace files
+*.code-workspace
